@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Christmas Surprise for Potchie</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Georgia, serif;
+            background: linear-gradient(135deg, #f6c4d4, #ffe3ed, #eeb2c8);
+            color: #a94370;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 100%;
+            min-height: 100vh;
+            padding: 25px 15px 45px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            font-size: clamp(27px, 6vw, 42px);
+            color: #c83278;
+            margin: 0 0 18px;
+            text-shadow: 1px 2px 3px #ffffff;
+        }
+
+        .subtitle {
+            font-size: 17px;
+            margin: 15px 0 5px;
+        }
+
+        .bouquet {
+            margin: 25px auto 5px;
+            cursor: pointer;
+            animation: float 3s ease-in-out infinite;
+            transition: transform 0.4s ease;
+        }
+
+        .bouquet img {
+            width: min(310px, 80vw);
+            height: auto;
+            object-fit: contain;
+            filter: drop-shadow(0 8px 10px rgba(130, 50, 85, 0.2));
+            transition: transform 0.4s ease;
+        }
+
+        .bouquet:hover img {
+            transform: scale(1.07);
+        }
+
+        .bouquet:active img {
+            transform: scale(0.95);
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-12px);
+            }
+        }
+
+        .instruction {
+            font-size: 17px;
+            margin-top: 12px;
+            color: #b4547b;
+        }
+
+        .letter {
+            display: none;
+            width: min(650px, 95%);
+            background: #fff9f5;
+            padding: 30px 25px;
+            margin: 35px auto;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(120, 50, 80, 0.2);
+            text-align: left;
+            line-height: 1.8;
+            color: #78475a;
+            animation: appear 1s ease;
+        }
+
+        .letter h2 {
+            text-align: center;
+            color: #cf4c86;
+            margin-top: 0;
+        }
+
+        .letter p {
+            white-space: pre-line;
+            margin: 15px 0;
+        }
+
+        .signature {
+            text-align: right;
+            color: #c64b80;
+            font-weight: bold;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .heart {
+            position: fixed;
+            bottom: -30px;
+            color: #e66c9c;
+            font-size: 20px;
+            pointer-events: none;
+            animation: rise 6s linear forwards;
+            z-index: 0;
+        }
+
+        @keyframes rise {
+            to {
+                transform: translateY(-110vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        button {
+            background: #d95c91;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 25px;
+            font-size: 15px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background: #bd4078;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>A Christmas Surprise 🎀</h1>
+
+        <p class="subtitle">
+            A little something made especially for you, Potchie.
+        </p>
+
+        <!-- CLICKABLE REAL TULIP BOUQUET -->
+        <div class="bouquet" onclick="openLetter()">
+            <img src="Tulips.png" alt="Pink Tulip Bouquet">
+        </div>
+
+        <p class="instruction" id="instruction">
+            Click the tulips to open your surprise 🌷
+        </p>
+
+        <!-- LETTER -->
+        <div class="letter" id="letter">
+
+            <h2>🎀💗 Merry Christmas, Potchie! 🎄</h2>
+
+            <p>
+                🎀💗 Hi, Potchie! Merry, merry Christmas! 🎄✨
+
+                I hope maging masaya ang araw mo and that you enjoy this Christmas season kasama ang family and friends
+                mo. My wish for you is to have brighter days ahead, more reasons to smile, and a beautiful year filled
+                with blessings and happiness. 🌷
+
+                Potchie, may konti rin akong gustong sabihin. Matagal ko na itong tinatago, and I think this letter is
+                the right place to finally say it.
+
+                I really, really like you, Potchie. I like you, and honestly, I would love to have the chance to court
+                you someday. Pero natatakot din ako na baka kapag nag-take ako ng risk, magbago ang friendship natin or
+                mawala kung ano man ang meron tayo ngayon. Kaya minsan, I choose to keep these feelings to myself and
+                treasure you as my best friend.
+
+                I'm not a perfect person, and I know I still have a lot to learn and improve about myself. I don't want
+                to pressure you or make you feel that you have to give me the same feelings in return. I respect you,
+                your feelings, and your boundaries. I understand din na important ang timing and that age is something
+                we should consider carefully.
+
+                Maybe not now, Potchie. Maybe someday, if the time is right and we both feel comfortable, I hope I can
+                tell you these things in person and ask for the chance to court you properly. For now, I'm happy to be
+                someone who supports you and wishes the best for you.
+
+                Please always take care of yourself, Potchie. Keep smiling, enjoy every little moment, and never forget
+                how special you are. I hope these tulips remind you that someone is wishing you nothing but happiness.
+                🌷💗
+
+                Once again, merry, merry Christmas, Potchie — my cutest best friend! 🎄🎀
+            </p>
+
+            <p class="signature">
+                With warmest wishes,<br>
+                For Potchie! 💗
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="music" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+
+        let opened = false;
+
+        function openLetter() {
+
+            if (opened) return;
+
+            opened = true;
+
+            // Play music after clicking
+            const music = document.getElementById("music");
+            music.volume = 0.5;
+            music.play().catch(error => {
+                console.log("Music could not play:", error);
+            });
+
+            // Show the letter
+            document.getElementById("letter").style.display = "block";
+
+            // Change instruction
+            document.getElementById("instruction").innerHTML =
+                "Your little surprise is here! 💗";
+
+            // Scroll to letter
+            setTimeout(() => {
+                document.getElementById("letter").scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+            }, 300);
+
+        }
+
+        // Floating hearts
+        function createHeart() {
+
+            const heart = document.createElement("div");
+
+            heart.className = "heart";
+            heart.innerHTML = "💗";
+
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 8000);
+
+        }
+
+        setInterval(createHeart, 800);
+
+    </script>
+
+</body>
+
+</html>
